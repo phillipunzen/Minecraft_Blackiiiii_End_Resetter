@@ -1,0 +1,19 @@
+# Konfiguration für Blackiiiii_End_Resetter
+# Wie oft sollen Enderdrache und Endkristalle respawnen?
+dragon-respawn-count: 1
+crystal-respawn-count: 1
+prefix: '[BER]'
+auto-reset: true
+reset-cron: "0 0 1 * *"
+
+messages:
+  reset_broadcast: "Der Enderdrache ist zurückgekehrt"
+  no_end_world: "End-Welt nicht gefunden!"
+  crystals_saved: "Endkristall-Positionen gespeichert: %count%"
+  crystals_save_error: "Fehler beim Speichern der Kristall-Positionen!"
+  no_crystals: "Keine Kristall-Positionen registriert!"
+  end_reset: "End wurde zurückgesetzt!"
+  config_reloaded: "Konfiguration und Kristall-Positionen neu geladen!"
+  next_reset: "Nächster End-Reset: %date%"
+  usage: "Benutzung: /ber <registerend|resetend|reload|status>"
+  no_permission: "&cDu hast keine Berechtigung für diesen Befehl!"

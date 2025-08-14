@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/main/resources/config.yml">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/resources/config.yml" />
+              <option name="originalContent" value="# Konfiguration für Blackiiiii_End_Resetter&#10;# Wie oft sollen Enderdrache und Endkristalle respawnen?&#10;dragon-respawn-count: 1&#10;crystal-respawn-count: 1&#10;prefix: '[BER]'&#10;auto-reset: true&#10;reset-cron: &quot;0 0 1 * *&quot;&#10;&#10;messages:&#10;  reset_broadcast: &quot;Der Enderdrache ist zurückgekehrt&quot;&#10;  no_end_world: &quot;End-Welt nicht gefunden!&quot;&#10;  crystals_saved: &quot;Endkristall-Positionen gespeichert: %count%&quot;&#10;  crystals_save_error: &quot;Fehler beim Speichern der Kristall-Positionen!&quot;&#10;  no_crystals: &quot;Keine Kristall-Positionen registriert!&quot;&#10;  end_reset: &quot;End wurde zurückgesetzt!&quot;&#10;  config_reloaded: &quot;Konfiguration und Kristall-Positionen neu geladen!&quot;&#10;  next_reset: &quot;Nächster End-Reset: %date%&quot;&#10;  usage: &quot;Benutzung: /ber &lt;registerend|resetend|reload|status&gt;&quot;&#10;" />
+              <option name="updatedContent" value="# Konfiguration für Blackiiiii_End_Resetter&#10;# Wie oft sollen Enderdrache und Endkristalle respawnen?&#10;dragon-respawn-count: 1&#10;crystal-respawn-count: 1&#10;prefix: '[BER]'&#10;auto-reset: true&#10;reset-cron: &quot;0 0 1 * *&quot;&#10;&#10;messages:&#10;  reset_broadcast: &quot;Der Enderdrache ist zurückgekehrt&quot;&#10;  no_end_world: &quot;End-Welt nicht gefunden!&quot;&#10;  crystals_saved: &quot;Endkristall-Positionen gespeichert: %count%&quot;&#10;  crystals_save_error: &quot;Fehler beim Speichern der Kristall-Positionen!&quot;&#10;  no_crystals: &quot;Keine Kristall-Positionen registriert!&quot;&#10;  end_reset: &quot;End wurde zurückgesetzt!&quot;&#10;  config_reloaded: &quot;Konfiguration und Kristall-Positionen neu geladen!&quot;&#10;  next_reset: &quot;Nächster End-Reset: %date%&quot;&#10;  usage: &quot;Benutzung: /ber &lt;registerend|resetend|reload|status&gt;&quot;&#10;  no_permission: &quot;&amp;cDu hast keine Berechtigung für diesen Befehl!&quot;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

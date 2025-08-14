@@ -1,0 +1,19 @@
+name: Blackiiiii_End_Resetter
+version: '1.0'
+main: de.phillipunzen.blackiiiii_End_Resetter.Blackiiiii_End_Resetter
+api-version: '1.21'
+prefix: '[BER]'
+commands:
+  ber:
+    description: End-Resetter Befehle
+    usage: /ber <registerend|resetend|reload|status>
+    aliases: [blackendresetter]
+    tab-complete:
+      - registerend
+      - resetend
+      - reload
+      - status
+permissions:
+  ber.admin:
+    description: Erlaubt die Nutzung aller End-Resetter Befehle
+    default: op
